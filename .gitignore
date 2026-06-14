@@ -1,0 +1,40 @@
+# ---- Secrets ----
+.env
+.env.local
+.env.*.local
+
+# ---- Node ----
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+frontend/package-lock.json
+
+# ---- Build output ----
+frontend/dist/
+frontend/.vite/
+dist/
+
+# ---- Python ----
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.python-version
+
+# ---- IDE ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+logs/
